@@ -1,0 +1,17 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: kiwis-potatos
+  title: kiwis-potatos
+  annotations:
+    github.com/project-slug: rhdh-beginners-guide/kiwis-potatos
+    backstage.io/kubernetes-id: kiwis-potatos
+    argocd/app-name: kiwis-potatos-rhdh
+  tags:
+    - quarkus
+    - java
+    - maven
+spec:
+  type: service
+  owner: superusers
+  lifecycle: experimental
